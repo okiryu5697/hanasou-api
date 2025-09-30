@@ -1,0 +1,19 @@
+<configuration scan="true">
+
+  <!-- Show Logback's internal status messages on the console -->
+  <statusListener class="ch.qos.logback.core.status.OnConsoleStatusListener"/>
+
+  <!-- Console appender -->
+  <appender name="CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+    <encoder>
+      <!-- timestamp, log level, logger name, and the actual message -->
+      <pattern>%d{yyyy-MM-dd HH:mm:ss.SSS} %highlight([%level]) [%thread] %logger{36} - %msg%n</pattern>
+    </encoder>
+  </appender>
+
+  <!-- Root logger: INFO and above -->
+  <root level="INFO">
+    <appender-ref ref="CONSOLE"/>
+  </root>
+
+</configuration>
